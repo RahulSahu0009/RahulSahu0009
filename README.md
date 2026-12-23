@@ -85,7 +85,7 @@
 
 <div align="center">
 
-[![Rahul's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=RahulSahu0009&theme=tokyo-night&hide_border=false&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![RahulSahu0009's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RahulSahu0009&color=00ff33&bg_color=13010b&title_color=00ff40&line=00942c&area_color=05ff44&point=00fbff&area=true&hide_border=true&days=30&height=410&radius=6)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
